@@ -1,0 +1,20 @@
+<section class="trips-container">
+  <header class="trips-hero">
+    <h1>Discover Your Next Adventure</h1>
+    <p>Explore our curated destinations around the world and find your perfect getaway.</p>
+  </header>
+
+  <div class="trips-grid">
+    <div class="trip-card" *ngFor="let trip of trips">
+      <img [src]="trip.image" [alt]="trip.name">
+      <div class="trip-info">
+        <h2>{{ trip.name }}</h2>
+        <p>{{ trip.description }}</p>
+        <div class="trip-footer">
+          <span class="price">{{ trip.price }}</span>
+          <button class="book-btn">Book Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
